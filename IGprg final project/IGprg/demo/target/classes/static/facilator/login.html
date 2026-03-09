@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Facilitator Login</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+body{
+background:linear-gradient(135deg,#9c27b0,#673ab7);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.login-card{
+background:white;
+max-width:380px;
+width:100%;
+padding:30px;
+border-radius:12px;
+box-shadow:0 8px 25px rgba(0,0,0,0.2);
+}
+
+.login-title{
+text-align:center;
+margin-bottom:25px;
+color:#9c27b0;
+font-weight:600;
+}
+
+.input-group-text{
+background:#9c27b0;
+color:white;
+border:none;
+}
+
+.login-btn{
+background:#9c27b0;
+color:white;
+border-radius:8px;
+}
+
+.login-btn:hover{
+background:#7b1fa2;
+}
+
+.error-text{
+color:red;
+text-align:center;
+display:none;
+margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-card">
+
+<h5 class="login-title">
+<i class="bi bi-person-badge-fill"></i> Facilitator Login
+</h5>
+
+<form id="loginForm">
+
+<div class="input-group mb-3">
+<span class="input-group-text">
+<i class="bi bi-person-fill"></i>
+</span>
+<input type="text" id="username" class="form-control" placeholder="Username" required>
+</div>
+
+<div class="input-group mb-3">
+<span class="input-group-text">
+<i class="bi bi-lock-fill"></i>
+</span>
+<input type="password" id="password" class="form-control" placeholder="Password" required>
+</div>
+
+<button class="btn login-btn w-100">Login</button>
+
+<div id="errorMsg" class="error-text">
+Invalid username or password
+</div>
+
+</form>
+</div>
+
+<script>
+
+document.getElementById("loginForm").addEventListener("submit",async function(e){
+
+e.preventDefault();
+
+const username=document.getElementById("username").value.trim();
+const password=document.getElementById("password").value.trim();
+const errorMsg=document.getElementById("errorMsg");
+
+errorMsg.style.display="none";
+
+try{
+
+const response=await fetch("http://localhost:8080/api/facilitators/login",{
+method:"POST",
+headers:{
+"Content-Type":"application/json"
+},
+body:JSON.stringify({
+username:username,
+password:password
+})
+});
+
+if(!response.ok){
+errorMsg.style.display="block";
+return;
+}
+
+const data=await response.json();
+
+if(!data || !data.username){
+errorMsg.style.display="block";
+return;
+}
+
+/* ✅ Save login session */
+sessionStorage.setItem("username",data.username);
+
+/* ✅ Redirect */
+window.location.href="dashboard.html";
+
+}catch(error){
+console.error(error);
+errorMsg.innerText="Server error";
+errorMsg.style.display="block";
+}
+
+});
+
+</script>
+
+</body>
+</html>

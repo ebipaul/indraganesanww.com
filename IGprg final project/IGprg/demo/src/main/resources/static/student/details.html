@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
+    <link rel="stylesheet" href="/main.css">
+    <link rel="shortcut icon" href="/images/igcas logo.png">
+
+    <title>Indra Ganesan College of Arts & Science</title>
+</head>
+<style>
+<!--body{-->
+<!--background: linear-gradient(135deg,#6A1B9A,#9C27B0);-->
+<!--}-->
+
+.profile-card{
+max-width:900px;
+margin:auto;
+border-radius:12px;
+}
+
+.detail-row{
+border-bottom:1px solid #e0e0e0;
+padding:12px 0;
+}
+
+.detail-row:last-child{
+border-bottom:none;
+}
+
+.label{
+font-weight:600;
+color:#333;
+}
+
+.value{
+color:#555;
+}
+</style>
+
+</head>
+
+<body>
+
+<section class="hero">
+    <nav class="container">
+
+        <div class="flex-fill d-flex flex-column flex-md-row flex-sm-column
+                    align-items-center justify-content-between text-center gap-3">
+
+            <!-- LEFT : Email + Phone -->
+            <div class="d-flex flex-column flex-md-row gap-3 align-items-center small">
+                    <span>
+                        <i class="bi bi-envelope me-1"></i>
+                        principal@igcas.com | <i class="bi bi-telephone me-1"></i>
+                        +91 0431 1234 345
+                    </span>
+            </div>
+
+            <!-- CENTER : Admission Button -->
+            <div class="flex-fill text-center">
+                <a href="/student/index.html" target="_blank" class="btn btn-primary btn-sm px-4 log-btn">
+                    Student Login
+                </a>
+
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLScYKtt4sCkvbTyfk7Ci3e2E_wMyON6w8gU1Rw8H9WH_Z-Z41A/viewform"
+                   target="_blank" class="btn btn-primary btn-sm px-4 admission-btn">
+                    Online Admissions
+                </a>
+
+                <a href="" target="_blank" class="btn btn-primary btn-sm px-4 log-btn">
+                    Login
+                </a>
+            </div>
+
+            <!-- RIGHT : Social Icons -->
+            <div class="flex-fill d-flex gap-3 justify-content-md-end">
+                <a href="https://www.facebook.com/p/Indra-Ganesan-Institutions-100069961153286/" target="_blank">
+                    <i class="bi bi-facebook fs-5"></i>
+                </a>
+
+                <a href="https://www.instagram.com/indra_ganesan_institutions/" target="_blank">
+                    <i class="bi bi-instagram fs-5"></i>
+                </a>
+
+                <a href="https://x.com/IndraGanesanIn1" target="_blank">
+                    <i class="bi bi-twitter fs-5"></i>
+                </a>
+            </div>
+
+        </div>
+
+    </nav>
+</section>
+
+<!-- MOBILE IGCE NAVBAR -->
+<section class="mobile-igce">
+    <div class="mobile-nav-container">
+
+        <div class="mobile-left">
+            <img src="/images/igcas logo.png" alt="IGCAS Logo" class="mobile-logo">
+
+            <div class="mobile-text">
+                <h6 class="mobile-title">IGCAS</h6>
+                <small>Indra Ganesan College of Arts & Science</small>
+                <div class="mobile-naac">Affliated to Bharadhidasan University</div>
+            </div>
+        </div>
+
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="mobile-dropdown" id="mobileMenu">
+        <a href="/index.html">Home</a>
+        <a href="/about/about.html">About</a>
+        <a href="/academics/academics.html">Academics</a>
+        <a href="/admission/admission.html">Admissions</a>
+        <a href="/facilities/facilities.html">Facilities</a>
+        <a href="/gallery/gallery.html">Gallery</a>
+        <a href="/contact/contact.html">Contact Us</a>
+    </div>
+</section>
+
+<!-- Nav bar centered logo and text -->
+<section class="header-navbar py-3">
+    <div class="container d-flex align-items-center justify-content-center gap-4 text-center text-md-start">
+        <!-- logo -->
+        <img src="/images/igcas logo.png" alt="College logo" class="college-logo">
+
+        <!-- Text -->
+        <div>
+            <h6 class="college-title1 mb-0">
+                இந்திரா கணேசன் கலை மற்றும் அறிவியல் கல்லூரி
+            </h6>
+
+            <h2 class="college-title2 mb-1">Indra Ganesan College of Arts & Science</h2>
+            <p class="college-ad mb-0 small">
+                Manikandam, Tiruchirapalli, Tamil Nadu, India. 620 012
+            </p>
+            <span class="accredit">(Affliated to Bharadhidasan University)</span>
+        </div>
+    </div>
+</section>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+            <ul class="navbar-nav gap-3">
+                <li class="nav-item">
+                    <a href="/index.html" class="nav-link">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="/about/about.html" class="nav-link">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="/academics/academics.html" class="nav-link">Academics</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="/admission/admission.html" class="nav-link">Admission</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="/management/management.html" class="nav-link">Management</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="/facilities/facilities.html" class="nav-link">Facilities</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="/gallery/gallery.html" class="nav-link">Gallery</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="/contact/contact.html" class="nav-link">Contact Us</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+<div class="container mt-5 mb-5">
+
+<div class="card shadow profile-card">
+
+<div class="card-header bg-primary text-white">
+<h4 class="mb-0">
+<i class="bi bi-person-circle"></i>
+Student Personal Details
+</h4>
+</div>
+
+<div class="card-body">
+
+<div class="row detail-row">
+<div class="col-md-4 label">Name</div>
+<div class="col-md-8 value" id="name"></div>
+</div>
+
+<div class="row detail-row">
+<div class="col-md-4 label">Date of Birth</div>
+<div class="col-md-8 value" id="dob"></div>
+</div>
+
+<div class="row detail-row">
+<div class="col-md-4 label">Student Code</div>
+<div class="col-md-8 value" id="studentCode"></div>
+</div>
+
+<div class="row detail-row">
+<div class="col-md-4 label">Register Number</div>
+<div class="col-md-8 value" id="registerNumber"></div>
+</div>
+
+<div class="row detail-row">
+<div class="col-md-4 label">Degree</div>
+<div class="col-md-8 value" id="degree"></div>
+</div>
+
+<div class="row detail-row">
+<div class="col-md-4 label">Academic Year</div>
+<div class="col-md-8 value" id="academicYear"></div>
+</div>
+
+<div class="row detail-row">
+<div class="col-md-4 label">Institution</div>
+<div class="col-md-8 value" id="institution"></div>
+</div>
+
+<div class="row detail-row">
+<div class="col-md-4 label">Email</div>
+<div class="col-md-8 value" id="email"></div>
+</div>
+
+<div class="row detail-row">
+<div class="col-md-4 label">Address</div>
+<div class="col-md-8 value" id="address"></div>
+</div>
+
+<div class="text-center mt-4">
+<button class="btn" onclick="logout()">
+<i class="bi bi-box-arrow-right"></i>
+Logout
+</button>
+</div>
+
+</div>
+</div>
+</div>
+
+<!-- Footer -->
+<footer class="main-footer">
+    <div class="container-fluid px-0">
+        <div class="container">
+            <div class="row gy-4">
+
+                <!-- Column 1 -->
+                <div class="col-lg-5 col-md-6">
+                    <h4 class="footer-title">
+                        Indra Ganesan College of Arts and Science
+                    </h4>
+                    <p class="footer-text">
+                        Premier institution committed to excellence in technical
+                        education since 2008.
+                    </p>
+
+                    <a href="#" class="bdu-badge">
+                        <i class="bi bi-award-fill me-2"></i> BDU Accredited
+                    </a>
+
+                    <div class="social-icons mt-4">
+                        <a href="https://www.facebook.com/p/Indra-Ganesan-Institutions-100069961153286/"><i
+                                class="bi bi-facebook"></i></a>
+                        <a href="https://www.instagram.com/indra_ganesan_institutions/"><i
+                                class="bi bi-instagram"></i></a>
+                        <a href="https://x.com/IndraGanesanIn1"><i class="bi bi-twitter"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-heading">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="/index.html">Home</a></li>
+                        <li><a href="/about/about.html">About</a></li>
+                        <li><a href="/academics/academics.html">Academics</a></li>
+                        <li><a href="/admission/admission.html">Admissions</a></li>
+                        <li><a href="/contact/contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-heading">Contact Info</h5>
+                    <ul class="contact-info">
+                        <li><i class="bi bi-geo-alt-fill"></i>
+                            IG Valley, Manikandam,
+                            Tiruchirappalli - 620012,
+                            Tamil Nadu, India
+                        </li>
+                        <li><i class="bi bi-envelope-fill"></i>
+                            principal@igcas.com
+                        </li>
+                        <li><i class="bi bi-telephone-fill"></i>
+                            +91-431-1234567
+                        </li>
+                        <li><i class="bi bi-phone-fill"></i>
+                            +91 123 456 7890
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Bottom -->
+            <div class="footer-bottom text-center">
+                Designed & Developed by
+                <span class="brand-name">Zenthrova Solutions</span>
+                © 2026. All rights reserved.
+            </div>
+        </div>
+
+        <!-- Scroll Top -->
+        <button class="scroll-top">
+            <i class="bi bi-chevron-up"></i>
+        </button>
+    </div>
+</footer>
+
+<script>
+
+    if(localStorage.getItem("studentLoggedIn") !== "true"){
+        alert("Login first");
+        window.location.href="/student-login.html";
+    }
+
+    document.addEventListener("DOMContentLoaded", function(){
+
+        const studentData = localStorage.getItem("studentData");
+
+        if(!studentData){
+            alert("Please login first.");
+            window.location.href="student-login.html";
+            return;
+        }
+
+        const student = JSON.parse(studentData);
+
+        document.getElementById("name").innerText = student.name;
+        document.getElementById("dob").innerText = student.dateOfBirth;
+        document.getElementById("studentCode").innerText = student.studentCode;
+        document.getElementById("registerNumber").innerText = student.registerNumber;
+        document.getElementById("degree").innerText = student.degree;
+        document.getElementById("academicYear").innerText = student.academicYear;
+        document.getElementById("institution").innerText = student.institution;
+        document.getElementById("email").innerText = student.email;
+        document.getElementById("address").innerText = student.address;
+
+    });
+
+    function logout(){
+
+    if(confirm("Are you sure you want to logout?")){
+        localStorage.clear();
+        window.location.href="/index.html";
+    }
+
+}
+
+</script>
+
+</body>
+</html>

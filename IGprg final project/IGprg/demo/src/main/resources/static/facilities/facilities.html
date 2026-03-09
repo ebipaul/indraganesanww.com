@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
+    <link rel="stylesheet" href="/main.css">
+    <link rel="stylesheet" href="facilities.css">
+    <link rel="shortcut icon" href="/images/igcas logo.png">
+
+    <title>Indra Ganesan College of Arts & Science</title>
+
+</head>
+
+<body>
+<section class="hero">
+    <nav class="container">
+
+        <div class="flex-fill d-flex flex-column flex-md-row flex-sm-column
+                    align-items-center justify-content-between text-center gap-3">
+
+            <!-- LEFT : Email + Phone -->
+            <div class="d-flex flex-column flex-md-row gap-3 align-items-center small">
+                    <span>
+                        <i class="bi bi-envelope me-1"></i>
+                        principal@igcas.com | <i class="bi bi-telephone me-1"></i>
+                        +91 0431 1234 345
+                    </span>
+            </div>
+
+            <!-- CENTER : Admission Button -->
+            <div class="flex-fill text-center">
+                <a href="/student/index.html" target="_blank" class="btn btn-primary btn-sm px-4 log-btn">
+                    Student Login
+                </a>
+
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLScYKtt4sCkvbTyfk7Ci3e2E_wMyON6w8gU1Rw8H9WH_Z-Z41A/viewform"
+                   target="_blank" class="btn btn-primary btn-sm px-4 admission-btn">
+                    Online Admissions
+                </a>
+
+                <a href="/facilator/login.html" target="_blank" class="btn btn-primary btn-sm px-4 log-btn">
+                    Login
+                </a>
+            </div>
+
+            <!-- RIGHT : Social Icons -->
+            <div class="flex-fill d-flex gap-3 justify-content-md-end">
+                <a href="https://www.facebook.com/p/Indra-Ganesan-Institutions-100069961153286/" target="_blank">
+                    <i class="bi bi-facebook fs-5"></i>
+                </a>
+
+                <a href="https://www.instagram.com/indra_ganesan_institutions/" target="_blank">
+                    <i class="bi bi-instagram fs-5"></i>
+                </a>
+
+                <a href="https://x.com/IndraGanesanIn1" target="_blank">
+                    <i class="bi bi-twitter fs-5"></i>
+                </a>
+            </div>
+
+        </div>
+
+    </nav>
+</section>
+
+<!-- MOBILE IGCE NAVBAR -->
+<section class="mobile-igce">
+    <div class="mobile-nav-container">
+
+        <div class="mobile-left">
+            <img src="/images/igcas logo.png" alt="IGCAS Logo" class="mobile-logo">
+
+            <div class="mobile-text">
+                <h6 class="mobile-title">IGCAS</h6>
+                <small>Indra Ganesan College of Arts & Science</small>
+                <div class="mobile-naac">Affliated to Bharadhidasan University</div>
+            </div>
+        </div>
+
+        <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="mobile-dropdown" id="mobileMenu">
+        <a href="/index.html">Home</a>
+        <a href="/about/about.html">About</a>
+        <a href="/academics/academics.html">Academics</a>
+        <a href="/admission/admission.html">Admissions</a>
+        <a href="/facilities/facilities.html">Facilities</a>
+        <a href="/gallery/gallery.html">Gallery</a>
+        <a href="/contact/contact.html">Contact Us</a>
+    </div>
+</section>
+
+<!-- Nav bar centered logo and text -->
+<section class="header-navbar py-3">
+    <div class="container d-flex align-items-center justify-content-center gap-4 text-center text-md-start">
+        <!-- logo -->
+        <img src="/images/igcas logo.png" alt="College logo" class="college-logo">
+
+        <!-- Text -->
+        <div>
+            <h6 class="college-title1 mb-0">
+                இந்திரா கணேசன் கலை மற்றும் அறிவியல் கல்லூரி
+            </h6>
+
+            <h2 class="college-title2 mb-1">Indra Ganesan College of Arts & Science</h2>
+            <p class="college-ad mb-0 small">
+                Manikandam, Tiruchirapalli, Tamil Nadu, India. 620 012
+            </p>
+            <span class="accredit">(Affliated to Bharadhidasan University)</span>
+        </div>
+    </div>
+</section>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+    <div class="container">
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#mainNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+            <ul class="navbar-nav gap-3">
+                <li class="nav-item">
+                    <a href="/index.html" class="nav-link">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="/about/about.html" class="nav-link">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="/academics/academics.html" class="nav-link">Academics</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="/admission/admission.html" class="nav-link">Admission</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="/management/management.html" class="nav-link">Management</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="/facilities/facilities.html" class="nav-link">Facilities</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="/gallery/gallery.html" class="nav-link">Gallery</a>
+                </li>
+
+                <li class="nav-item">
+                    <a href="/contact/contact.html" class="nav-link">Contact Us</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="cf text-center mb-5 fw-bold">Campus Facilities</h2>
+
+            <div class="row g-4">
+
+                <!-- Library -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="facility-card h-100">
+                        <div class="facility-icon">
+                            <i class="bi bi-book"></i>
+                        </div>
+                        <h4>Library</h4>
+                        <p>
+                            The library contains technical books, general books, newspapers
+                            and magazines. It is open to staff and students with valid
+                            identity cards. Strict silence is maintained to ensure a
+                            productive learning environment.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Internet Cafe -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="facility-card h-100">
+                        <div class="facility-icon">
+                            <i class="bi bi-wifi"></i>
+                        </div>
+                        <h4>Internet Cafe</h4>
+                        <p>
+                            High-speed broadband internet facility is provided to students
+                            and staff. The network operates with complete redundancy and
+                            high-throughput connectivity, enabling access to unlimited
+                            educational resources.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Transportation -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="facility-card h-100">
+                        <div class="facility-icon">
+                            <i class="bi bi-bus-front"></i>
+                        </div>
+                        <h4>Transportation</h4>
+                        <p>
+                            College buses operate on multiple routes covering major parts
+                            of the city and surrounding areas, ensuring safe and convenient
+                            transportation for students and staff members.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Sports -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="facility-card h-100">
+                        <div class="facility-icon">
+                            <i class="bi bi-trophy"></i>
+                        </div>
+                        <h4>Sports</h4>
+                        <p>
+                            The college provides excellent sports facilities open to all
+                            students, encouraging both competitive participation and
+                            recreational engagement for overall physical development.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Hostels -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="facility-card h-100">
+                        <div class="facility-icon">
+                            <i class="bi bi-house-door"></i>
+                        </div>
+                        <h4>Hostels</h4>
+                        <p>
+                            A well-designed hostel is situated outside the campus, surrounded
+                            by greenery. It offers single, double, and four-seater rooms with
+                            excellent amenities and hygienic food facilities.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Cafeteria -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="facility-card h-100">
+                        <div class="facility-icon">
+                            <i class="bi bi-cup-hot"></i>
+                        </div>
+                        <h4>Cafeteria</h4>
+                        <p>
+                            The cafeteria serves a variety of snacks and beverages on working
+                            days. Lunch facilities are also available for students, staff,
+                            and visitors in a clean and comfortable setting.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Health Center -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="facility-card h-100">
+                        <div class="facility-icon">
+                            <i class="bi bi-heart-pulse"></i>
+                        </div>
+                        <h4>Health Center</h4>
+                        <p>
+                            The college provides a well-equipped health center to ensure the
+                            well-being of students and staff. Basic medical facilities and
+                            first-aid services are available on campus to address immediate
+                            health concerns.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Language Lab -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="facility-card h-100">
+                        <div class="facility-icon">
+                            <i class="bi bi-translate"></i>
+                        </div>
+                        <h4>Language Lab</h4>
+                        <p>
+                            The Language Lab is designed to enhance communication and soft
+                            skills through interactive learning tools and digital resources.
+                            It supports students in developing proficiency in English and
+                            other languages for academic and professional growth.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Emergency & Personal Safety -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="facility-card h-100">
+                        <div class="facility-icon">
+                            <i class="bi bi-shield-exclamation"></i>
+                        </div>
+                        <h4>Emergency & Personal Safety</h4>
+                        <p>
+                            The institution ensures a safe and secure campus environment through
+                            well-defined emergency response systems, first-aid facilities, and
+                            safety protocols. Surveillance systems and dedicated personnel
+                            continuously monitor campus activities to maintain discipline and
+                            provide immediate assistance during unforeseen situations.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+<!-- Footer -->
+<footer class="main-footer">
+    <div class="container-fluid px-0">
+        <div class="container">
+            <div class="row gy-4">
+
+                <!-- Column 1 -->
+                <div class="col-lg-5 col-md-6">
+                    <h4 class="footer-title">
+                        Indra Ganesan College of Arts and Science
+                    </h4>
+                    <p class="footer-text">
+                        Premier institution committed to excellence in technical
+                        education since 2008.
+                    </p>
+
+                    <a href="#" class="bdu-badge">
+                        <i class="bi bi-award-fill me-2"></i> BDU Accredited
+                    </a>
+
+                    <div class="social-icons mt-4">
+                        <a href="https://www.facebook.com/p/Indra-Ganesan-Institutions-100069961153286/"><i
+                                class="bi bi-facebook"></i></a>
+                        <a href="https://www.instagram.com/indra_ganesan_institutions/"><i
+                                class="bi bi-instagram"></i></a>
+                        <a href="https://x.com/IndraGanesanIn1"><i class="bi bi-twitter"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="footer-heading">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="/index.html">Home</a></li>
+                        <li><a href="/about/about.html">About</a></li>
+                        <li><a href="/academics/academics.html">Academics</a></li>
+                        <li><a href="/admission/admission.html">Admissions</a></li>
+                        <li><a href="/contact/contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-heading">Contact Info</h5>
+                    <ul class="contact-info">
+                        <li><i class="bi bi-geo-alt-fill"></i>
+                            IG Valley, Manikandam,
+                            Tiruchirappalli - 620012,
+                            Tamil Nadu, India
+                        </li>
+                        <li><i class="bi bi-envelope-fill"></i>
+                            principal@igcas.com
+                        </li>
+                        <li><i class="bi bi-telephone-fill"></i>
+                            +91-431-1234567
+                        </li>
+                        <li><i class="bi bi-phone-fill"></i>
+                            +91 123 456 7890
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Bottom -->
+            <div class="footer-bottom text-center">
+                Designed & Developed by
+                <span class="brand-name">Zenthrova Solutions</span>
+                © 2026. All rights reserved.
+            </div>
+        </div>
+
+        <!-- Scroll Top -->
+        <button class="scroll-top">
+            <i class="bi bi-chevron-up"></i>
+        </button>
+    </div>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- About Section Animation -->
+    <script>
+
+        //mobile navbar 
+        function toggleMobileMenu() {
+            document.getElementById("mobileMenu").classList.toggle("active");
+        }
+
+        // Scroll To Top
+        const scrollBtn = document.querySelector(".scroll-top");
+
+        window.addEventListener("scroll", function () {
+            if (window.scrollY > 200) {
+                scrollBtn.style.display = "block";
+            } else {
+                scrollBtn.style.display = "none";
+            }
+        });
+
+        scrollBtn.addEventListener("click", function () {
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+        });
+    </script>
+</body>
+
+</html>
+
+<!-- links:
+https://www.facebook.com/p/Indra-Ganesan-Institutions-100069961153286/
+https://www.instagram.com/indra_ganesan_institutions/
+https://x.com/IndraGanesanIn1 -->

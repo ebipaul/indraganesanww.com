@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Login</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+
+body{
+background: linear-gradient(135deg,#6A1B9A,#9C27B0);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.login-card{
+background:white;
+width:100%;
+max-width:380px;
+border-radius:12px;
+padding:30px;
+box-shadow:0 10px 30px rgba(0,0,0,0.25);
+}
+
+.login-title{
+text-align:center;
+font-weight:600;
+margin-bottom:25px;
+color:#6A1B9A;
+}
+
+.input-group-text{
+background:#9c27b0;
+color:white;
+border:none;
+}
+
+.form-control:focus{
+box-shadow:none;
+border-color:#9c27b0;
+}
+
+.login-btn{
+background:#9c27b0;
+color:white;
+border-radius:8px;
+}
+
+.login-btn:hover{
+background:#7b1fa2;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="login-card">
+
+<h5 class="login-title">Student Login</h5>
+
+<form id="loginForm">
+
+<div class="input-group mb-3">
+<span class="input-group-text">
+<i class="bi bi-person-fill"></i>
+</span>
+
+<input
+type="text"
+class="form-control"
+id="regNo"
+placeholder="Registration Number"
+required>
+
+</div>
+
+<div class="input-group mb-3">
+
+<span class="input-group-text">
+<i class="bi bi-calendar3"></i>
+</span>
+
+<input
+type="date"
+class="form-control"
+id="dob"
+required>
+
+</div>
+
+<button type="submit" class="btn login-btn w-100">
+Login
+</button>
+
+</form>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+    document.getElementById("loginForm").addEventListener("submit", async function(e){
+
+    e.preventDefault();
+
+    const regNo = document.getElementById("regNo").value;
+    const dob = document.getElementById("dob").value;
+
+    const response = await fetch("http://localhost:8080/api/students/login", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+            registerNumber: regNo,
+            dateOfBirth: dob
+        })
+    });
+
+    const data = await response.json();
+    console.log(data);
+
+    if(data){
+
+        localStorage.setItem("studentLoggedIn", "true");
+        localStorage.setItem("studentData", JSON.stringify(data));
+
+        alert("Login Successful");
+
+        window.location.href="/student/details.html";
+
+    }else{
+        alert("Invalid Register No or DOB");
+    }
+
+});
+
+</script>
+
+</body>
+</html>
